@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cyden DCosta, photographer, video editor and graphic designer. Explore selected work from STEENBECKEDITOR.">
+  <meta name="theme-color" content="#101110">
+  <title>Cyden DCosta — STEENBECKEDITOR</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="editorial.css">
+  <link rel="preload" href="fonts/instrument-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" src="site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#work">Skip to work</a>
+  <div class="film-leader" hidden>
+    <div class="leader-scene" aria-hidden="true">
+      <div class="leader-image"></div>
+      <div class="leader-lens"></div>
+      <div class="leader-slate"></div>
+      <div class="leader-center">
+        <span class="mono">STEENBECKEDITOR</span>
+        <div class="leader-cues">
+          <span>lights.</span>
+          <span>Camera.</span>
+          <span><em>Action</em></span>
+        </div>
+        <span class="leader-track"></span>
+      </div>
+    </div>
+    <div class="leader-shutter" aria-hidden="true"></div>
+    <button class="leader-skip mono" type="button">Skip intro <span aria-hidden="true">↗</span></button>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+  <header class="header">
+    <a class="brand" href="#top"><b class="mark" aria-hidden="true"><i></i><i></i><i></i></b><span>STEENBECKEDITOR</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu <span>+</span></button>
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="#work">Work</a><a href="#about">About</a><a href="#services">Services</a><a class="mobile-contact" href="#contact">Get in touch</a>
+    </nav>
+    <a class="header-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="name">
+      <div class="hero-media" aria-hidden="true"><img src="media/low-light-wide.webp" alt="" fetchpriority="high"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-optics" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="hero-portrait"><img src="media/seated-portrait.webp" alt="Cyden DCosta seated in a chair" fetchpriority="high"></div>
+      <div class="hero-inner contain">
+        <div class="hero-main">
+          <p class="eyebrow hero-kicker">Photography · Film · Design</p>
+          <h1 id="name"><span><b>Cyden</b></span><span><b><em>DCosta</em></b></span></h1>
+          <div class="hero-actions">
+            <a class="button primary" href="#work">Explore work <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="hero-foot"><span>Photography, video editing<br>and graphic design.</span><a class="mono" href="#work" aria-label="Scroll to selected work">Scroll <span aria-hidden="true">↓</span></a></div>
+      </div>
+    </section>
+
+    <section id="work" class="section work contain" aria-labelledby="work-heading">
+      <div class="work-head reveal">
+        <div><p class="eyebrow">The portfolio</p><h2 id="work-heading">Selected <em>work</em></h2></div>
+        <p class="section-lead">Portraits, edits and designs, from studio sessions to the dance floor.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" data-filter="all" aria-pressed="true">All work</button>
+        <button type="button" data-filter="motion" aria-pressed="false">Motion Pictures</button>
+        <button type="button" data-filter="photo" aria-pressed="false">Photography</button>
+        <button type="button" data-filter="design" aria-pressed="false">Design Theory</button>
+      </div>
+      <div id="project-grid" class="project-grid"></div>
+      <div id="work-status" class="sr-only" role="status"></div>
+      <noscript><p>Watch my work on <a href="https://www.instagram.com/steenbeckeditor">Instagram</a>.</p></noscript>
+    </section>
+
+    <section id="about" class="section about" aria-labelledby="about-heading">
+      <div class="contain about-layout">
+        <div class="reveal">
+          <p class="eyebrow">About</p>
+          <h2 id="about-heading">Behind<br><em>the work</em></h2>
+          <button class="about-still gear-link" type="button" data-project="camera-study"><img src="media/camera-at-sunset.webp" loading="lazy" alt=""><span class="mono">View the gear <span aria-hidden="true">↗</span></span></button>
+        </div>
+        <div class="about-content reveal">
+          <p class="intro">I’m Cyden DCosta, a photographer, video editor and graphic designer.</p>
+          <p>I shoot and edit photos and videos, create graphics, and develop visual content. My experience spans studio editing and design, wedding photography, and photo editing.</p>
+          <h3>Experience</h3>
+          <dl class="experience">
+            <div><dt>Tiger Studio</dt><dd>Video Editor &amp; Graphic Designer</dd></div>
+            <div><dt>Chowgule’s</dt><dd>Video Editing &amp; Graphic Design</dd></div>
+            <div><dt>Wedding Photography</dt><dd>Photographer &amp; Photo Editor</dd></div>
+          </dl>
+          <h3>Skills</h3>
+          <ul class="chips"><li>Photography</li><li>Video editing</li><li>Graphic design</li><li>Content creation</li><li>Photo editing</li><li>Design software</li><li>Branding &amp; layout</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section services contain" aria-labelledby="services-heading">
+      <div class="reveal"><p class="eyebrow">Services</p><h2 id="services-heading">What <em>I do</em></h2></div>
+      <div class="service-list">
+        <details class="reveal" open>
+          <summary><span class="service-name">Photography</span><span class="expand" aria-hidden="true"></span></summary>
+          <ul><li>Event photography</li><li>Portrait photography</li><li>Birthday party photography</li><li>Lifestyle photography</li></ul>
+        </details>
+        <details class="reveal">
+          <summary><span class="service-name">Design Theory</span><span class="service-type">Graphic design</span><span class="expand" aria-hidden="true"></span></summary>
+          <ul><li>Movie poster design</li><li>Creative graphic design</li><li>Promotional posters</li><li>Social media graphics</li><li>Digital artwork</li></ul>
+        </details>
+        <details class="reveal">
+          <summary><span class="service-name">Motion Pictures</span><span class="service-type">Videography &amp; editing</span><span class="expand" aria-hidden="true"></span></summary>
+          <ul><li>Real estate videos</li><li>Movie trailers</li><li>Cinematic videos</li><li>Event videography</li><li>Promotional videos</li><li>Cinematic reels</li><li>Video editing</li></ul>
+        </details>
+      </div>
+      <div class="training reveal">
+        <h3>Training &amp; certifications</h3>
+        <div><h4>Graphic Design Training</h4><p>Recognised as a Top Performer. Verified and certified by Internshala Trainings.</p></div>
+        <div><h4>UI/UX Design</h4><p>Internshala Trainings · July–August 2023</p><p>Six-week certified online programme covering design basics, Figma, design systems, finance app design, web design and a final project.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="contact" aria-labelledby="contact-heading">
+    <div class="contain">
+      <div class="contact-top reveal">
+        <div><p class="eyebrow">Contact</p><h2 id="contact-heading">Project <em>inquiries</em></h2></div>
+        <p>For bookings and collaborations, share what you’re planning, your timeline, and the kind of work you need.</p>
+      </div>
+      <nav class="contact-links reveal" aria-label="Contact channels">
+        <a href="https://wa.me/919370271879?text=Hi%20Cyden%2C%20I%20came%20across%20your%20portfolio%20and%20would%20like%20to%20work%20with%20you%20on%20an%20upcoming%20project.%20Are%20you%20available%20to%20discuss%20the%20scope%20and%20timeline%3F" target="_blank" rel="noopener noreferrer">
+          <span><strong>WhatsApp</strong><small>Start a conversation</small></span><span class="contact-arrow" aria-hidden="true"></span>
+        </a>
+        <a href="mailto:cydend15@gmail.com?subject=Project%20inquiry&amp;body=Hi%20Cyden%2C%0D%0A%0D%0AI%20came%20across%20your%20portfolio%20and%20would%20like%20to%20work%20with%20you%20on%20an%20upcoming%20project.%20Are%20you%20available%20to%20discuss%20the%20scope%20and%20timeline%3F%0D%0A%0D%0ABest%2C%0D%0A">
+          <span><strong>Email</strong><small>cydend15@gmail.com</small></span><span class="contact-arrow" aria-hidden="true"></span>
+        </a>
+        <a href="https://www.instagram.com/steenbeckeditor" target="_blank" rel="noopener noreferrer">
+          <span><strong>Instagram</strong><small>@steenbeckeditor</small></span><span class="contact-arrow" aria-hidden="true"></span>
+        </a>
+        <a href="https://x.com/SteenbeckEditor" target="_blank" rel="noopener noreferrer">
+          <span><strong>X / Twitter</strong><small>@SteenbeckEditor</small></span><span class="contact-arrow" aria-hidden="true"></span>
+        </a>
+      </nav>
+      <div class="footer-meta mono"><span>© Cyden DCosta · STEENBECKEDITOR</span><a href="#top">Back to top ↑</a></div>
+    </div>
+  </footer>
+
+  <dialog class="project-dialog" aria-labelledby="project-title">
+    <div class="glass-reflection" aria-hidden="true"></div>
+    <div class="dialog-inner">
+      <div class="dialog-bar"><div><p id="project-type" class="eyebrow"></p><h2 id="project-title"></h2></div><button class="dialog-close" type="button" aria-label="Close project" autofocus>×</button></div>
+      <div id="project-media"></div>
+      <ul id="project-gear" class="chips" aria-label="Gear shown" hidden></ul>
+      <div class="dialog-nav"><button type="button" id="previous-project">← Previous</button><span id="dialog-count" class="mono"></span><button type="button" id="next-project">Next →</button></div>
+    </div>
+  </dialog>
+</body>
+</html>
